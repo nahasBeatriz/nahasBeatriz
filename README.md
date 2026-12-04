@@ -66,7 +66,7 @@ Programação de microcontroladores ESP32 em C++, aplicativos móveis em React N
 | [XSS-CloudComputing_Cybersecurity](https://github.com/nahasBeatriz/XSS-CloudComputing_Cybersecurity) | Ambiente em containers Docker demonstrando um ataque Stored XSS |
 
 ---
-
+<!--
 ## Estatísticas
 
 <p align="center">
@@ -75,5 +75,5 @@ Programação de microcontroladores ESP32 em C++, aplicativos móveis em React N
 </p>
 
 ---
-
+-->
 <p align="center"><sub>Curitiba, Paraná — Brasil</sub></p>
